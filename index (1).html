@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Space Runner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gameWrap">
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="hudBox" id="scoreBox">คะแนน: <span id="scoreVal">0</span></div>
+    <div class="hudBox" id="lives">พลังชีวิต:<span>🛡</span><span>🛡</span><span>🛡</span></div>
+    <div class="hudBox" id="timeBox">เวลา: <span id="timeVal">60</span>s</div>
+  </div>
+
+  <button id="muteBtn">🔊</button>
+
+  <div id="mobileControls">
+    <button id="jumpBtn">กระโดด</button>
+  </div>
+
+  <div id="overlay">
+    <h1>🚀 Mini Space Runner</h1>
+    <p>กด <b>Space</b> หรือแตะปุ่ม "กระโดด" เพื่อกระโดดข้ามอุกกาบาตและเศษยานอวกาศ<br>
+    มีพลังชีวิตทั้งหมด 3 หน่วย และเวลาเล่น 60 วินาที</p>
+    <button class="btn" id="startBtn">เริ่มเกม</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
